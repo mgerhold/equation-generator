@@ -9,3 +9,13 @@ This program has been vibe-coded using the following prompt and ChatGPT.
 > - Greife gerne auf eine existierende Bibliothek zurück (z. B. `sympy`), falls das einfacher ist.
 > 
 > Generiere dann das Script, sodass man mehrere Aufgaben, am besten inkl. Lösungsweg und Lösung erstellen lassen kann.
+
+## Prerequisites
+
+- [`uv`](https://docs.astral.sh/uv/)
+
+## Executing the Program
+
+```sh
+uv run main.py
+```
